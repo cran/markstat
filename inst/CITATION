@@ -1,0 +1,11 @@
+citHeader <- bibentry(
+  bibtype = "Manual",
+  title   = "markstat: mark correlation functions for spatial point patterns",
+  author  = c(
+    person("Mehdi", "Moradi"),
+    person("Matthias", "Eckardt")
+  ),
+  year    = "2025"
+)
+
+"Note: Please cite individual papers corresponding to specific functions for detailed references."
